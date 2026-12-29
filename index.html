@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Personal Expense Tracker</h1>
+
+    <form id="expense-form" class="form" novalidate>
+      <div class="field">
+        <label for="title">Expense name</label>
+        <input type="text" id="title" placeholder="e.g., Coffee" />
+      </div>
+      <div class="field">
+        <label for="amount">Amount</label>
+        <input type="number" id="amount" placeholder="0.00" step="0.01" />
+      </div>
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="Food">Food</option>
+          <option value="Travel">Travel</option>
+          <option value="Study">Study</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-primary">Add</button>
+    </form>
+
+    <p id="error-msg" class="error" role="alert"></p>
+
+    <div class="controls">
+      <div class="field-inline">
+        <label for="filter-category">Filter:</label>
+        <select id="filter-category">
+          <option value="All">All</option>
+          <option value="Food">Food</option>
+          <option value="Travel">Travel</option>
+          <option value="Study">Study</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="summary">
+        <span>Total Spent: <strong id="total">0.00</strong></span>
+        <button type="button" id="copy-total-btn" class="btn-secondary">Copy total</button>
+      </div>
+    </div>
+
+    <ul id="expense-list" class="list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
