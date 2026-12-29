@@ -1,4 +1,4 @@
-ersonal Expense Tracker
+Personal Expense Tracker
 
 A lightweight, responsive Personal Expense Tracker built with HTML, CSS, and vanilla JavaScript for the CosmoDex Web Development Cohort (Week 1 assignment).
 
